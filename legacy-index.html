@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>मोरे पाटील उद्योग समूह | जमीन मोजणी, नकाशा व बांधकाम सेवा</title>
+<meta name="description" content="MPUG - मोरे पाटील उद्योग समूह. जमीन मोजणी, घराचे प्लॅन, नकाशा वाचन, ७/१२ मार्गदर्शन व बांधकाम विषयक सर्व सेवा एकाच ठिकाणी.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi:ital@0;1&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --land-green:#24392E;
+    --land-green-light:#33513F;
+    --soil:#A8632E;
+    --soil-light:#C97F44;
+    --paper:#F4EEDF;
+    --paper-dark:#E8DFC7;
+    --ink:#1C2620;
+    --brass:#C8A227;
+    --line:rgba(28,38,32,0.14);
+    --whatsapp:#25D366;
+    --whatsapp-dark:#1DA851;
+    --radius:2px;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Noto Sans Devanagari','Segoe UI',sans-serif;
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+
+  h1,h2,h3,.display{
+    font-family:'Tiro Devanagari Marathi',serif;
+    font-weight:400;
+    letter-spacing:0.2px;
+  }
+
+  .mono{
+    font-family:'JetBrains Mono',monospace;
+  }
+
+  a{color:inherit;text-decoration:none;}
+
+  img,svg{display:block;max-width:100%;}
+
+  /* ---------- Background grid texture ---------- */
+  .grid-bg{
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size:44px 44px;
+  }
+
+  /* ---------- Top bar ---------- */
+  .topbar{
+    background:var(--land-green);
+    color:var(--paper);
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.74rem;
+    letter-spacing:0.06em;
+    padding:7px 0;
+    text-align:center;
+  }
+  .topbar span{opacity:0.85;}
+  .topbar strong{color:var(--brass);font-weight:600;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:100;
+    background:var(--paper);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-wrap{
+    max-width:1180px;margin:0 auto;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:14px 24px;
+  }
+  .brandmark{display:flex;align-items:center;gap:12px;}
+  .logo-box{
+    width:52px;height:52px;
+    background:var(--land-green);
+    border-radius:var(--radius);
+    display:flex;align-items:center;justify-content:center;
+    flex-shrink:0;
+    position:relative;
+  }
+  .logo-box::after{
+    content:"";
+    position:absolute;inset:4px;
+    border:1px solid rgba(244,238,223,0.35);
+  }
+  .logo-box span{
+    font-family:'JetBrains Mono',monospace;
+    font-weight:700;
+    color:var(--brass);
+    font-size:1.05rem;
+    letter-spacing:0.03em;
+  }
+  .brand-text .full-name{
+    font-family:'Tiro Devanagari Marathi',serif;
+    font-size:1.28rem;
+    color:var(--land-green);
+    line-height:1.1;
+  }
+  .brand-text .sub-name{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.62rem;
+    letter-spacing:0.09em;
+    color:var(--soil);
+    text-transform:uppercase;
+    margin-top:2px;
+  }
+  .nav-actions{display:flex;gap:10px;align-items:center;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:11px 20px;
+    border-radius:var(--radius);
+    font-weight:600;
+    font-size:0.92rem;
+    cursor:pointer;
+    border:1px solid transparent;
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  .btn:active{transform:scale(0.97);}
+  .btn-primary{background:var(--soil);color:var(--paper);}
+  .btn-primary:hover{background:var(--soil-light);}
+  .btn-whatsapp{background:var(--whatsapp);color:#fff;}
+  .btn-whatsapp:hover{background:var(--whatsapp-dark);}
+  .btn-outline{background:transparent;color:var(--land-green);border-color:var(--land-green);}
+  .btn-outline:hover{background:var(--land-green);color:var(--paper);}
+  .nav-call{display:none;}
+  @media(min-width:720px){.nav-call{display:inline-flex;}}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;
+    padding:72px 24px 90px;
+    overflow:hidden;
+  }
+  .hero-inner{
+    max-width:1180px;margin:0 auto;
+    display:grid;grid-template-columns:1.1fr 0.9fr;gap:56px;
+    align-items:center;
+  }
+  @media(max-width:900px){.hero-inner{grid-template-columns:1fr;gap:48px;}}
+
+  .eyebrow{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.76rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--soil);
+    display:flex;align-items:center;gap:10px;
+    margin-bottom:22px;
+  }
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--soil);}
+
+  .hero h1{
+    font-size:clamp(2.1rem, 4.6vw, 3.3rem);
+    color:var(--land-green);
+    line-height:1.22;
+    margin-bottom:22px;
+  }
+  .hero h1 em{
+    font-style:normal;
+    color:var(--soil);
+    border-bottom:3px solid var(--brass);
+  }
+  .hero p.lead{
+    font-size:1.08rem;
+    color:#3A473E;
+    max-width:52ch;
+    margin-bottom:34px;
+  }
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:40px;}
+  .btn-lg{padding:15px 26px;font-size:1rem;}
+
+  .trust-row{
+    display:flex;gap:0;
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.8rem;
+    color:var(--land-green);
+    flex-wrap:wrap;
+  }
+  .trust-row span{
+    padding:0 16px 0 0;margin-right:16px;
+    border-right:1px solid var(--line);
+    letter-spacing:0.03em;
+  }
+  .trust-row span:last-child{border-right:none;}
+  .trust-row strong{color:var(--soil);}
+
+  /* Hero survey diagram */
+  .survey-plot{
+    position:relative;
+    background:var(--paper-dark);
+    border:1px solid var(--line);
+    border-radius:4px;
+    padding:20px;
+  }
+  .survey-plot .plot-label{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.68rem;
+    color:var(--land-green);
+    letter-spacing:0.08em;
+    display:flex;justify-content:space-between;
+    margin-bottom:10px;
+    opacity:0.75;
+  }
+
+  /* ---------- Section shells ---------- */
+  section{padding:88px 24px;}
+  .section-inner{max-width:1180px;margin:0 auto;}
+  .section-head{max-width:640px;margin-bottom:52px;}
+  .section-head .eyebrow{margin-bottom:16px;}
+  .section-head h2{
+    font-size:clamp(1.7rem,3vw,2.3rem);
+    color:var(--land-green);
+    line-height:1.3;
+  }
+  .section-head p{color:#4A554D;margin-top:14px;font-size:1.02rem;}
+
+  .band-alt{background:var(--land-green);color:var(--paper);}
+  .band-alt .section-head h2{color:var(--paper);}
+  .band-alt .section-head p{color:rgba(244,238,223,0.75);}
+  .band-alt .eyebrow{color:var(--brass);}
+  .band-alt .eyebrow::before{background:var(--brass);}
+
+  /* ---------- Services grid ---------- */
+  .services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  .service-card{
+    background:var(--paper);
+    padding:30px 26px;
+    transition:background .18s ease;
+  }
+  .service-card:hover{background:var(--paper-dark);}
+  .service-num{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.72rem;
+    color:var(--soil);
+    letter-spacing:0.08em;
+    margin-bottom:16px;
+  }
+  .service-icon{
+    width:38px;height:38px;
+    margin-bottom:18px;
+    color:var(--land-green);
+  }
+  .service-card h3{
+    font-size:1.14rem;
+    color:var(--land-green);
+    margin-bottom:10px;
+    font-weight:400;
+  }
+  .service-card p{
+    font-size:0.92rem;
+    color:#565f58;
+  }
+
+  /* ---------- Why us / trust pillars ---------- */
+  .pillars{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:36px;
+  }
+  @media(max-width:800px){.pillars{grid-template-columns:1fr;}}
+  .pillar{
+    border-top:2px solid var(--brass);
+    padding-top:20px;
+  }
+  .pillar .pillar-word{
+    font-family:'Tiro Devanagari Marathi',serif;
+    font-size:1.5rem;
+    color:var(--paper);
+    margin-bottom:10px;
+  }
+  .pillar p{color:rgba(244,238,223,0.72);font-size:0.94rem;}
+
+  /* ---------- About / process ---------- */
+  .about-grid{
+    display:grid;grid-template-columns:0.9fr 1.1fr;gap:60px;align-items:start;
+  }
+  @media(max-width:900px){.about-grid{grid-template-columns:1fr;}}
+  .about-grid h2{
+    font-size:clamp(1.6rem,2.8vw,2.1rem);
+    color:var(--land-green);
+    margin-bottom:20px;
+  }
+  .about-grid p{color:#4A554D;margin-bottom:16px;}
+  .steps{list-style:none;}
+  .steps li{
+    display:grid;grid-template-columns:50px 1fr;gap:18px;
+    padding:20px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .steps li:first-child{border-top:1px solid var(--line);}
+  .steps .step-n{
+    font-family:'JetBrains Mono',monospace;
+    color:var(--soil);font-weight:700;font-size:0.95rem;
+  }
+  .steps h4{color:var(--land-green);font-weight:600;font-size:1rem;margin-bottom:4px;}
+  .steps p{color:#5b665e;font-size:0.9rem;}
+
+  /* ---------- Contact ---------- */
+  .contact-grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:0;
+    border:1px solid var(--line);
+    background:var(--paper-dark);
+  }
+  @media(max-width:800px){.contact-grid{grid-template-columns:1fr;}}
+  .contact-info{padding:44px 40px;}
+  .contact-info h2{color:var(--land-green);font-size:1.7rem;margin-bottom:14px;}
+  .contact-info p{color:#4A554D;margin-bottom:30px;max-width:42ch;}
+  .contact-line{
+    display:flex;align-items:center;gap:14px;
+    padding:16px 0;border-top:1px solid var(--line);
+  }
+  .contact-line:last-child{border-bottom:1px solid var(--line);}
+  .contact-line .ci-icon{
+    width:20px;height:20px;color:var(--soil);flex-shrink:0;
+  }
+  .contact-line .ci-label{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.68rem;letter-spacing:0.08em;
+    text-transform:uppercase;color:#8a9088;
+    display:block;margin-bottom:2px;
+  }
+  .contact-line .ci-value{font-weight:600;color:var(--land-green);font-size:1.02rem;}
+  .contact-cta{
+    padding:44px 40px;
+    background:var(--land-green);
+    color:var(--paper);
+    display:flex;flex-direction:column;justify-content:center;
+    gap:18px;
+  }
+  .contact-cta h3{font-size:1.3rem;color:var(--paper);}
+  .contact-cta p{color:rgba(244,238,223,0.72);font-size:0.94rem;}
+  .qr-box{
+    margin-top:10px;
+    background:var(--paper);
+    padding:14px;
+    width:fit-content;
+    border-radius:4px;
+  }
+  .qr-box canvas{display:block;}
+  .qr-cap{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.66rem;color:rgba(244,238,223,0.6);
+    margin-top:8px;letter-spacing:0.05em;
+  }
+
+  /* ---------- Footer ---------- */
+  footer{
+    background:var(--ink);color:rgba(244,238,223,0.55);
+    padding:34px 24px;
+    font-size:0.82rem;
+  }
+  .footer-inner{
+    max-width:1180px;margin:0 auto;
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;
+  }
+  .footer-inner strong{color:var(--paper);}
+
+  /* ---------- WhatsApp floating button ---------- */
+  .wa-float{
+    position:fixed;bottom:24px;right:24px;z-index:200;
+    width:60px;height:60px;border-radius:50%;
+    background:var(--whatsapp);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 6px 18px rgba(0,0,0,0.28);
+    cursor:pointer;
+    animation:wa-pulse 2.6s infinite;
+  }
+  .wa-float svg{width:30px;height:30px;fill:#fff;}
+  @keyframes wa-pulse{
+    0%{box-shadow:0 6px 18px rgba(0,0,0,0.28),0 0 0 0 rgba(37,211,102,0.5);}
+    70%{box-shadow:0 6px 18px rgba(0,0,0,0.28),0 0 0 14px rgba(37,211,102,0);}
+    100%{box-shadow:0 6px 18px rgba(0,0,0,0.28),0 0 0 0 rgba(37,211,102,0);}
+  }
+  .wa-tooltip{
+    position:fixed;bottom:38px;right:96px;z-index:200;
+    background:var(--land-green);color:var(--paper);
+    padding:9px 14px;border-radius:4px;
+    font-size:0.82rem;font-weight:600;
+    white-space:nowrap;
+    opacity:0;pointer-events:none;
+    transition:opacity .2s ease;
+  }
+  .wa-float:hover + .wa-tooltip,.wa-tooltip.show{opacity:1;}
+
+  /* ---------- Scroll reveal ---------- */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  @media (prefers-reduced-motion: reduce){
+    .reveal{opacity:1;transform:none;transition:none;}
+    .wa-float{animation:none;}
+    html{scroll-behavior:auto;}
+  }
+
+  @media(max-width:600px){
+    .nav-wrap{padding:12px 16px;}
+    .brand-text .full-name{font-size:1.05rem;}
+    .hero{padding:44px 16px 60px;}
+    section{padding:60px 16px;}
+    .contact-info,.contact-cta{padding:32px 24px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span>जमीन, नकाशे व बांधकाम विषयक सर्व सेवा एकाच ठिकाणी &nbsp;•&nbsp; संपर्क: <strong>9923991364</strong></span>
+</div>
+
+<header>
+  <div class="nav-wrap">
+    <div class="brandmark">
+      <div class="logo-box"><span>MPUG</span></div>
+      <div class="brand-text">
+        <div class="full-name">मोरे पाटील उद्योग समूह</div>
+        <div class="sub-name">More Patil Udyog Samuh</div>
+      </div>
+    </div>
+    <div class="nav-actions">
+      <a href="tel:9923991364" class="btn btn-outline nav-call">📞 कॉल करा</a>
+      <a href="https://wa.me/919923991364?text=नमस्कार%2C%20मला%20जमीन%20मोजणी%2Fनकाशा%20सेवेबद्दल%20माहिती%20हवी%20आहे." target="_blank" class="btn btn-whatsapp">व्हॉट्सॲप</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero grid-bg">
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">MPUG · भूमापन व बांधकाम सल्ला</div>
+      <h1>जमीन मोजणीपासून <em>बांधकाम</em> मार्गदर्शनापर्यंत — सर्व एकाच ठिकाणी</h1>
+      <p class="lead">मोरे पाटील उद्योग समूह गेली अनेक वर्षे शेतकरी व जमीनमालकांना जमीन मोजणी, घराचे प्लॅन, नकाशा वाचन आणि महसूल विषयक अचूक व विश्वासार्ह सेवा देत आहे.</p>
+      <div class="hero-ctas">
+        <a href="https://wa.me/919923991364?text=नमस्कार%2C%20मला%20जमीन%20मोजणी%2Fनकाशा%20सेवेबद्दल%20माहिती%20हवी%20आहे." target="_blank" class="btn btn-whatsapp btn-lg">
+          🟢 WhatsApp वर संपर्क करा
+        </a>
+        <a href="tel:9923991364" class="btn btn-primary btn-lg">📞 9923991364</a>
+      </div>
+      <div class="trust-row">
+        <span><strong>विश्वास</strong> — शेकडो समाधानी ग्राहक</span>
+        <span><strong>अचूकता</strong> — प्रमाणित मोजणी पद्धत</span>
+        <span><strong>जलद सेवा</strong> — वेळेत काम पूर्ण</span>
+      </div>
+    </div>
+
+    <div class="survey-plot reveal">
+      <div class="plot-label"><span>गट क्र. १४७ / २</span><span>क्षेत्र: १.२४ हे.</span></div>
+      <svg viewBox="0 0 400 380" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0" y="0" width="400" height="380" fill="none"/>
+        <polygon points="60,40 340,70 320,300 90,330" fill="none" stroke="#24392E" stroke-width="2" stroke-dasharray="6 5"/>
+        <line x1="60" y1="40" x2="320" y2="300" stroke="#A8632E" stroke-width="1" stroke-dasharray="3 4" opacity="0.6"/>
+        <circle cx="60" cy="40" r="6" fill="#C8A227"/>
+        <circle cx="340" cy="70" r="6" fill="#C8A227"/>
+        <circle cx="320" cy="300" r="6" fill="#C8A227"/>
+        <circle cx="90" cy="330" r="6" fill="#C8A227"/>
+        <text x="30" y="30" font-family="JetBrains Mono, monospace" font-size="11" fill="#24392E">A</text>
+        <text x="348" y="65" font-family="JetBrains Mono, monospace" font-size="11" fill="#24392E">B</text>
+        <text x="326" y="318" font-family="JetBrains Mono, monospace" font-size="11" fill="#24392E">C</text>
+        <text x="62" y="348" font-family="JetBrains Mono, monospace" font-size="11" fill="#24392E">D</text>
+        <text x="150" y="185" font-family="Tiro Devanagari Marathi, serif" font-size="18" fill="#33513F" opacity="0.55">प्लॉट सर्वेक्षण</text>
+        <g stroke="#24392E" stroke-width="1" opacity="0.35">
+          <line x1="20" y1="360" x2="380" y2="360"/>
+          <line x1="20" y1="356" x2="20" y2="364"/>
+          <line x1="380" y1="356" x2="380" y2="364"/>
+        </g>
+        <text x="170" y="376" font-family="JetBrains Mono, monospace" font-size="10" fill="#24392E" opacity="0.6">उत्तर दिशा ↑</text>
+        <g transform="translate(345,20)" opacity="0.7">
+          <circle cx="0" cy="0" r="14" fill="none" stroke="#A8632E" stroke-width="1.4"/>
+          <line x1="0" y1="-14" x2="0" y2="14" stroke="#A8632E" stroke-width="1"/>
+          <line x1="-14" y1="0" x2="14" y2="0" stroke="#A8632E" stroke-width="1"/>
+          <text x="-3" y="-18" font-family="JetBrains Mono, monospace" font-size="8" fill="#A8632E">N</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <div class="eyebrow">आमच्या सेवा</div>
+      <h2>जमीन व बांधकामाशी संबंधित प्रत्येक गरजेसाठी तज्ज्ञ सेवा</h2>
+      <p>मोजणीपासून ते बांधकाम मार्गदर्शनापर्यंत — प्रत्येक टप्प्यावर अचूक व कायदेशीर सल्ला.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-num">01</div>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg>
+        <h3>जमीन मोजणी</h3>
+        <p>अचूक भूमापन उपकरणांद्वारे शेतजमीन व प्लॉटची शास्त्रोक्त मोजणी.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">02</div>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M9 21V9"/></svg>
+        <h3>घराचे प्लॅन (2D / 3D)</h3>
+        <p>वास्तुशास्त्र लक्षात घेऊन घराचे सुबक व वापरण्यायोग्य 2D तसेच 3D आराखडे.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">03</div>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <h3>नकाशा वाचन</h3>
+        <p>जुने व नवीन नकाशे समजावून सांगणे व त्यातील सीमा-रेषा स्पष्ट करणे.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">04</div>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="M4 10h16M10 4v16"/></svg>
+        <h3>गट नकाशा / गाव नकाशा</h3>
+        <p>तालुका व गाव पातळीवरील गट नकाशे मिळवून देणे व त्यांचे विश्लेषण.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">05</div>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5M9 13h6M9 17h6"/></svg>
+        <h3>७/१२ व महसूल मार्गदर्शन</h3>
+        <p>सातबारा उतारा, फेरफार व महसूल दस्तऐवजांबाबत सखोल मार्गदर्शन.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">06</div>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="9"/></svg>
+        <h3>प्लॉट हद्द पडताळणी</h3>
+        <p>शेजारील हद्दींची पडताळणी करून वाद टाळण्यासाठी अचूक सीमा-निश्चिती.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">07</div>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5"/></svg>
+        <h3>बांधकाम मार्गदर्शन</h3>
+        <p>परवानगीपासून प्रत्यक्ष बांधकामापर्यंत योग्य तांत्रिक व कायदेशीर सल्ला.</p>
+      </div>
+      <div class="service-card reveal" style="display:flex;flex-direction:column;justify-content:center;align-items:flex-start;background:var(--land-green);">
+        <p style="color:rgba(244,238,223,0.85);font-size:0.95rem;margin-bottom:16px;">तुमच्या जमिनीबाबत शंका आहे? आत्ताच बोला.</p>
+        <a href="https://wa.me/919923991364" target="_blank" class="btn btn-whatsapp">🟢 WhatsApp चॅट सुरू करा</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band-alt">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <div class="eyebrow">आमची बांधिलकी</div>
+      <h2>तीन तत्त्वांवर उभा असलेला व्यवसाय</h2>
+    </div>
+    <div class="pillars">
+      <div class="pillar reveal">
+        <div class="pillar-word">विश्वास</div>
+        <p>प्रत्येक ग्राहकाशी पारदर्शक व्यवहार आणि दिलेल्या शब्दाला जागणारी सेवा — हीच आमची खरी ओळख आहे.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="pillar-word">अचूकता</div>
+        <p>आधुनिक उपकरणे व शास्त्रोक्त पद्धतींचा वापर करून प्रत्येक मोजणी व नकाशा तंतोतंत अचूक ठेवला जातो.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="pillar-word">जलद सेवा</div>
+        <p>ग्राहकांचा वेळ आणि गरज लक्षात घेऊन कमीत कमी वेळेत काम पूर्ण करून दिले जाते.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-inner about-grid">
+    <div class="reveal">
+      <div class="eyebrow">कार्यपद्धती</div>
+      <h2>तुमचे काम कसे पूर्ण केले जाते</h2>
+      <p>पहिल्या भेटीपासून ते अंतिम कागदपत्रे हातात मिळेपर्यंत, संपूर्ण प्रक्रिया सोपी व पारदर्शक ठेवली जाते.</p>
+      <p>कोणत्याही टप्प्यावर शंका असल्यास थेट फोन किंवा WhatsApp वर संपर्क साधता येतो.</p>
+    </div>
+    <ul class="steps">
+      <li class="reveal">
+        <div class="step-n">०१</div>
+        <div><h4>चौकशी व जागेची पाहणी</h4><p>WhatsApp किंवा कॉलद्वारे गरज समजून घेऊन प्रत्यक्ष जागेला भेट.</p></div>
+      </li>
+      <li class="reveal">
+        <div class="step-n">०२</div>
+        <div><h4>मोजणी / कागदपत्र तपासणी</h4><p>आवश्यक साधनांनी मोजणी आणि संबंधित सातबारा-नकाशे यांची पडताळणी.</p></div>
+      </li>
+      <li class="reveal">
+        <div class="step-n">०३</div>
+        <div><h4>अहवाल व आराखडा तयार करणे</h4><p>अचूक मोजमापांसह अहवाल, प्लॅन किंवा नकाशा तयार करून दिला जातो.</p></div>
+      </li>
+      <li class="reveal">
+        <div class="step-n">०४</div>
+        <div><h4>अंतिम सुपुर्दता</h4><p>सर्व कागदपत्रे व मार्गदर्शन देऊन काम पूर्ण केले जाते.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" class="grid-bg">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <div class="eyebrow">संपर्क</div>
+      <h2>आजच आमच्याशी बोला</h2>
+    </div>
+    <div class="contact-grid reveal">
+      <div class="contact-info">
+        <h2>मोरे पाटील उद्योग समूह</h2>
+        <p>जमीन मोजणी, नकाशे व बांधकाम विषयक सर्व सेवांसाठी आमच्याशी संपर्क साधा.</p>
+
+        <div class="contact-line">
+          <svg class="ci-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <div><span class="ci-label">फोन</span><a class="ci-value" href="tel:9923991364">9923991364</a></div>
+        </div>
+        <div class="contact-line">
+          <svg class="ci-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M17.5 3.5A9 9 0 1 0 21 12"/><path d="M12 7v5l3 3"/></svg>
+          <div><span class="ci-label">वेळ</span><span class="ci-value">सोम - शनि, सकाळी ९ ते संध्या. ७</span></div>
+        </div>
+        <div class="contact-line">
+          <svg class="ci-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div><span class="ci-label">ऑफिस पत्ता</span><span class="ci-value">[इथे संपूर्ण पत्ता टाका]</span></div>
+        </div>
+      </div>
+      <div class="contact-cta">
+        <h3>WhatsApp वर थेट बोला</h3>
+        <p>तुमचा प्रश्न लिहा आणि काही मिनिटांत उत्तर मिळवा — कॉलपेक्षा जलद व सोपे.</p>
+        <a href="https://wa.me/919923991364?text=नमस्कार%2C%20मला%20जमीन%20मोजणी%2Fनकाशा%20सेवेबद्दल%20माहिती%20हवी%20आहे." target="_blank" class="btn btn-whatsapp btn-lg" style="width:fit-content;">🟢 WhatsApp वर संपर्क करा</a>
+        <div class="qr-box">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&amp;data=https://wa.me/919923991364&amp;color=24392E&amp;bgcolor=F4EEDF" width="120" height="120" alt="WhatsApp QR कोड">
+          <div class="qr-cap">QR स्कॅन करून थेट WhatsApp उघडा</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div><strong>मोरे पाटील उद्योग समूह</strong> (MPUG) — जमीन मोजणी | घराचे प्लॅन | नकाशा वाचन | महसूल मार्गदर्शन</div>
+    <div class="mono">📞 9923991364</div>
+  </div>
+</footer>
+
+<a href="https://wa.me/919923991364?text=नमस्कार%2C%20मला%20जमीन%20मोजणी%2Fनकाशा%20सेवेबद्दल%20माहिती%20हवी%20आहे." target="_blank" class="wa-float" aria-label="WhatsApp वर संपर्क करा">
+  <svg viewBox="0 0 32 32"><path d="M16.001 2.667c-7.363 0-13.334 5.97-13.334 13.333 0 2.353.615 4.66 1.784 6.688L2.667 29.333l6.79-1.78a13.27 13.27 0 0 0 6.544 1.714h.006c7.362 0 13.333-5.97 13.333-13.333 0-3.562-1.388-6.912-3.907-9.431a13.25 13.25 0 0 0-9.432-3.836zm0 24.4h-.005a11.05 11.05 0 0 1-5.634-1.543l-.404-.24-4.03 1.057 1.076-3.928-.263-.403a11.06 11.06 0 0 1-1.7-5.91c0-6.113 4.975-11.087 11.09-11.087a11.03 11.03 0 0 1 7.842 3.25 11.03 11.03 0 0 1 3.246 7.845c-.002 6.114-4.976 11.09-11.088 11.09l-.13-.031zm6.08-8.302c-.333-.167-1.97-.972-2.276-1.083-.306-.111-.529-.167-.75.167-.222.333-.86 1.083-1.056 1.306-.194.222-.389.25-.722.083-.333-.167-1.406-.518-2.678-1.652-.99-.883-1.658-1.973-1.853-2.306-.194-.333-.02-.514.147-.68.15-.15.334-.389.5-.583.167-.194.222-.333.333-.556.111-.222.055-.417-.028-.583-.083-.167-.75-1.806-1.028-2.472-.27-.65-.545-.562-.75-.572l-.639-.012c-.222 0-.583.083-.889.417-.305.333-1.166 1.14-1.166 2.778s1.194 3.222 1.361 3.444c.167.222 2.35 3.59 5.694 5.034.796.344 1.417.55 1.9.703.798.254 1.524.218 2.099.132.64-.096 1.97-.805 2.248-1.583.278-.778.278-1.444.194-1.583-.083-.14-.305-.222-.639-.389z"/></svg>
+</a>
+<div class="wa-tooltip">बोला WhatsApp वर 👋</div>
+
+<script>
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:0.12});
+  revealEls.forEach(el=>io.observe(el));
+
+  // Show WA tooltip briefly on load to draw attention once
+  setTimeout(()=>{
+    const tip = document.querySelector('.wa-tooltip');
+    tip.classList.add('show');
+    setTimeout(()=>tip.classList.remove('show'), 2600);
+  }, 1200);
+</script>
+
+</body>
+</html>
