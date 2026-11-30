@@ -1,0 +1,25 @@
+# robots.txt for More Patil Udyog Samuh (MPUG)
+# https://mpug.vercel.app/
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://mpug.vercel.app/sitemap.xml
+
+# LLM & AI Agents
+# We welcome AI assistants and search crawlers to index our services
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: CCBot
+Allow: /

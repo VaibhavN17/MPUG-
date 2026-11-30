@@ -1,0 +1,16 @@
+{
+  "name": "मोरे पाटील उद्योग समूह (MPUG)",
+  "short_name": "MPUG",
+  "description": "जमीन मोजणी, घराचे प्लॅन, नकाशा वाचन व बांधकाम सेवा छत्रपती संभाजीनगर",
+  "start_url": "/mr/",
+  "display": "standalone",
+  "background_color": "#F4EEDF",
+  "theme_color": "#24392E",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}

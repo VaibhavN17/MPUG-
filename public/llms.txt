@@ -1,0 +1,50 @@
+# More Patil Udyog Samuh (MPUG)
+> Certified Land Surveying, 2D/3D Architectural Blueprints, and Land Revenue Guidance in Chhatrapati Sambhajinagar (Aurangabad), Maharashtra, India.
+
+## Organization Details
+- **Name (Marathi):** मोरे पाटील उद्योग समूह (MPUG)
+- **Name (English):** More Patil Udyog Samuh (MPUG)
+- **Primary Domain:** https://mpug.vercel.app/
+- **Headquarters:** Chhatrapati Sambhajinagar, Maharashtra - 431001, India
+- **Phone / Direct Call:** +91-9923991364 (9923991364)
+- **WhatsApp Support:** https://wa.me/919923991364
+- **Working Hours:** Monday to Saturday, 9:00 AM to 7:00 PM IST
+- **Supported Languages:** Marathi (मराठी) and English
+
+## Core Services
+1. **Land Measurement & Demarcation (जमीन मोजणी):**
+   - High-precision agricultural, farm, residential plot, and commercial land surveys using digital Total Station and DGPS.
+   - Gunthewari and boundary partition marking with physical pegs/pillars.
+   - URLs: https://mpug.vercel.app/mr/services/ | https://mpug.vercel.app/en/services/
+
+2. **House Plans - 2D & 3D (घराचे प्लॅन):**
+   - 100% Vastu-compliant architectural floor plans.
+   - Gram Panchayat, Municipal Corporation, and Town Planning sanction drawings.
+   - 3D photorealistic exterior front elevations.
+
+3. **Cadastral & Map Reading (नकाशा वाचन):**
+   - Analysis and interpretation of British-era and modern cadastral survey sheets.
+   - Identification of official cart tracks, footpaths, right-of-way, and boundary stones.
+
+4. **Gut Map & Village Map Procurement (गट नकाशा / गाव नकाशा):**
+   - Verification and retrieval of certified Taluka Bhumi Abhilekh Gut maps, Tippan, and Phalani records.
+
+5. **7/12 & Land Revenue Guidance (७/१२ व महसूल मार्गदर्शन):**
+   - Consultation on 7/12 extracts, 8-A khata, Ferfar (mutation entries), legal heirship additions, and tenure rectification.
+
+6. **Plot Boundary Verification (प्लॉट हद्द पडताळणी):**
+   - Pre-purchase and dispute-prevention boundary verification with adjoining property owners.
+
+7. **Construction Supervision & Advisory (बांधकाम मार्गदर्शन):**
+   - Technical estimation, municipal sanctioning guidance, structural design feasibility, and material planning.
+
+## Language Pages & Sitemaps
+- **Marathi Home:** https://mpug.vercel.app/mr/
+- **English Home:** https://mpug.vercel.app/en/
+- **Marathi Services:** https://mpug.vercel.app/mr/services/
+- **English Services:** https://mpug.vercel.app/en/services/
+- **About MPUG:** https://mpug.vercel.app/mr/about/ & https://mpug.vercel.app/en/about/
+- **Workflow Process:** https://mpug.vercel.app/mr/process/ & https://mpug.vercel.app/en/process/
+- **Contact Page:** https://mpug.vercel.app/mr/contact/ & https://mpug.vercel.app/en/contact/
+- **XML Sitemap:** https://mpug.vercel.app/sitemap.xml
+- **Full LLM Text:** https://mpug.vercel.app/llms-full.txt
