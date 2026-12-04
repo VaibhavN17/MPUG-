@@ -3,8 +3,9 @@ export const SITE_METADATA = {
   phone: '9923991364',
   phoneDisplay: '9923991364',
   whatsappDirect: 'https://wa.me/919923991364',
-  cityMarathi: 'छत्रपती संभाजीनगर (औरंगाबाद)',
-  cityEnglish: 'Chhatrapati Sambhajinagar (Aurangabad)',
+  cityMarathi: 'वैजापूर',
+  cityEnglish: 'Vaijapur',
+  serviceAreas: ['Vaijapur', 'Chhatrapati Sambhajinagar'],
   state: 'Maharashtra',
   country: 'India',
 };
@@ -35,7 +36,7 @@ export const CONTENT = {
       timingsLabel: 'वेळ',
       timings: 'सोम - शनि, सकाळी ९ ते संध्या. ७',
       addressLabel: 'कार्यालय पत्ता',
-      address: 'मोरे पाटील उद्योग समूह, छत्रपती संभाजीनगर, महाराष्ट्र - ४३१००१',
+      address: 'मोरे पाटील उद्योग समूह, वैजापूर, महाराष्ट्र',
       phoneLabel: 'फोन',
       email: 'contact@mpug.in'
     },
@@ -45,15 +46,15 @@ export const CONTENT = {
     pages: {
       home: {
         seo: {
-          title: 'मोरे पाटील उद्योग समूह | जमीन मोजणी, नकाशा व बांधकाम सेवा छत्रपती संभाजीनगर',
-          description: 'छत्रपती संभाजीनगरमध्ये शेतजमीन मोजणी, घराचे २D/३D नकाशे, सातबारा फेरफार मार्गदर्शन व बांधकाम सल्ला. अचूक व कायदेशीर सेवा.',
-          keywords: 'जमीन मोजणी जवळ, घराचा नकाशा बनवणे, प्लॉटची हद्द तपासणी, सातबारा उतारा मार्गदर्शन, मोरे पाटील उद्योग समूह, MPUG संभाजीनगर'
+          title: 'मोरे पाटील उद्योग समूह (MPUG) | वैजापूर जमीन मोजणी',
+          description: 'वैजापूर व छत्रपती संभाजीनगर परिसरात जमीन मोजणी, प्लॉट हद्द तपासणी, घराचे २D/३D नकाशे, गट नकाशा व ७/१२ मार्गदर्शन.',
+          keywords: 'मोरे पाटील उद्योग समूह वैजापूर, जमीन मोजणी वैजापूर, वैजापूर भूमापक, शेतजमीन मोजणी, प्लॉट हद्द मोजणी, घराचा नकाशा वैजापूर, गट नकाशा, सातबारा मार्गदर्शन, MPUG Vaijapur, land survey Vaijapur'
         },
         eyebrow: 'MPUG · भूमापन व बांधकाम सल्ला',
         titleBeforeEm: 'जमीन मोजणीपासून ',
         titleEm: 'बांधकाम',
         titleAfterEm: ' मार्गदर्शनापर्यंत — सर्व एकाच ठिकाणी',
-        lead: 'मोरे पाटील उद्योग समूह गेली अनेक वर्षे शेतकरी व जमीनमालकांना जमीन मोजणी, घराचे प्लॅन, नकाशा वाचन आणि महसूल विषयक अचूक व विश्वासार्ह सेवा देत आहे.',
+        lead: 'वैजापूर येथील कार्यालयातून मोरे पाटील उद्योग समूह वैजापूर व छत्रपती संभाजीनगर परिसरातील शेतकरी व जमीनमालकांना जमीन मोजणी, घराचे प्लॅन, नकाशा वाचन आणि महसूल विषयक अचूक व विश्वासार्ह सेवा देत आहे.',
         whatsappCta: '🟢 WhatsApp वर संपर्क करा',
         trustPillars: [
           { label: 'विश्वास', desc: 'शेकडो समाधानी ग्राहक' },
@@ -64,13 +65,13 @@ export const CONTENT = {
 
       services: {
         seo: {
-          title: 'आमच्या सेवा | जमीन मोजणी, घराचे प्लॅन, नकाशा वाचन, ७/१२ मार्गदर्शन | MPUG',
-          description: 'शेतजमीन मोजणी, २D/३D वास्तु प्लॅन, गट नकाशा व गाव नकाशा मिळवणे, प्लॉट हद्द पडताळणी आणि बांधकाम मंजुरी सल्ला. संपूर्ण सेवांची माहिती.',
-          keywords: 'जमीन मोजणी सेवा, २D ३D घराचे नकाशे, गट नकाशा संभाजीनगर, प्लॉट हद्द मोजणी, ७/१२ फेरफार सल्ला, बांधकाम परवानगी'
+          title: 'वैजापूर जमीन मोजणी व घराचे नकाशे | MPUG सेवा',
+          description: 'वैजापूर व छत्रपती संभाजीनगर परिसरात शेतजमीन मोजणी, २D/३D घराचे नकाशे, गट नकाशा, प्लॉट हद्द पडताळणी व ७/१२ मार्गदर्शन.',
+          keywords: 'जमीन मोजणी सेवा वैजापूर, वैजापूर भूमापक, २D ३D घराचे नकाशे वैजापूर, गट नकाशा वैजापूर, प्लॉट हद्द मोजणी, ७/१२ फेरफार सल्ला, बांधकाम सल्ला, land surveying services Vaijapur'
         },
         eyebrow: 'आमच्या सर्व सेवा',
         title: 'जमीन व बांधकामाशी संबंधित प्रत्येक गरजेसाठी तज्ज्ञ सेवा',
-        subtitle: 'मोजणीपासून ते बांधकाम मार्गदर्शनापर्यंत — प्रत्येक टप्प्यावर अचूक व कायदेशीर सल्ला.',
+        subtitle: 'वैजापूर व छत्रपती संभाजीनगर परिसरात मोजणीपासून बांधकाम मार्गदर्शनापर्यंत — प्रत्येक टप्प्यावर अचूक सल्ला.',
         items: [
           {
             num: '01',
@@ -130,13 +131,13 @@ export const CONTENT = {
 
       about: {
         seo: {
-          title: 'आमच्याबद्दल | मोरे पाटील उद्योग समूह (MPUG) छत्रपती संभाजीनगर',
-          description: 'विश्वास, अचूकता आणि जलद सेवा देणारा मोरे पाटील उद्योग समूह. भूमापन व बांधकाम क्षेत्रातील विश्वसनीय नाव.',
-          keywords: 'मोरे पाटील उद्योग समूह, MPUG बद्दल, जमीन मोजणी तज्ज्ञ संभाजीनगर, भूमापक छत्रपती संभाजीनगर'
+          title: 'मोरे पाटील उद्योग समूहाबद्दल | वैजापूर (MPUG)',
+          description: 'वैजापूर येथील मोरे पाटील उद्योग समूहाची जमीन मोजणी, घराचे नकाशे व महसूल मार्गदर्शन सेवा. वैजापूर व संभाजीनगर परिसरासाठी संपर्क करा.',
+          keywords: 'मोरे पाटील उद्योग समूह वैजापूर, MPUG Vaijapur, वैजापूर जमीन मोजणी तज्ज्ञ, भूमापक वैजापूर, land surveyor Vaijapur'
         },
         eyebrow: 'आमच्याबद्दल जाणून घ्या',
         title: 'विश्वास, अचूकता आणि ग्राहक समाधानाचा वारसा',
-        lead: 'मोरे पाटील उद्योग समूह (MPUG) ही शेतकरी, प्लॉटधारक, व्यावसायिक आणि घरमालकांसाठी जमीन व बांधकाम विषयक सर्वोत्कृष्ट सेवा देणारी विश्वासू संस्था आहे.',
+        lead: 'मोरे पाटील उद्योग समूह (MPUG) ही वैजापूर येथील शेतकरी, प्लॉटधारक, व्यावसायिक आणि घरमालकांसाठी जमीन व बांधकाम विषयक सेवा देणारी विश्वासू संस्था आहे.',
         story: [
           'जमीन ही प्रत्येक कुटुंबासाठी अमूल्य संपत्ती असते. जमिनीच्या सीमा, नकाशे किंवा महसुली कागदपत्रांमधील लहानशी चूक सुद्धा मोठ्या वादाला जन्म देऊ शकते. म्हणूनच मोरे पाटील उद्योग समूहाने आधुनिक तंत्रज्ञान आणि कायदेशीर नियमांचा सुवर्णमध्य साधून ग्राहकांना तंतोतंत अचूक मार्गदर्शन देण्याचा संकल्प केला आहे.',
           'गेल्या अनेक वर्षांच्या अनुभवातून आम्ही शेकडो शेतकऱ्यांना त्यांच्या जमिनीच्या हद्दी निश्चित करून दिल्या आहेत, अनेक कुटुंबांसाठी स्वप्नातील घरांचे वास्तुसम्मत नकाशे तयार केले आहेत, आणि महसूल विषयक गुंतागुंतीच्या प्रश्नांवर कायदेशीर तोडगे काढले आहेत.'
@@ -194,12 +195,12 @@ export const CONTENT = {
       contact: {
         seo: {
           title: 'संपर्क साधा | मोरे पाटील उद्योग समूह (MPUG) | फोन: 9923991364',
-          description: 'जमीन मोजणी, घराचे प्लॅन किंवा ७/१२ मार्गदर्शनासाठी आजच मोरे पाटील उद्योग समूहाशी संपर्क साधा. कार्यालय: छत्रपती संभाजीनगर.',
-          keywords: 'मोरे पाटील उद्योग समूह संपर्क, जमीन मोजणी फोन नंबर, संभाजीनगर भूमापक संपर्क, MPUG office'
+          description: 'वैजापूर येथील मोरे पाटील उद्योग समूहाशी जमीन मोजणी, घराचे प्लॅन किंवा ७/१२ मार्गदर्शनासाठी संपर्क साधा. वैजापूर व संभाजीनगर परिसरात सेवा.',
+          keywords: 'मोरे पाटील उद्योग समूह संपर्क वैजापूर, वैजापूर जमीन मोजणी फोन नंबर, वैजापूर भूमापक संपर्क, MPUG Vaijapur contact'
         },
         eyebrow: 'आमच्याशी संपर्क साधा',
         title: 'आजच आमच्या कार्यालयाशी किंवा थेट WhatsApp वर बोला',
-        desc: 'जमीन मोजणी, नकाशा वाचन, घराचे प्लॅन किंवा महसूल विषयक कोणत्याही मदतीसाठी आम्ही सदैव तत्पर आहोत.',
+        desc: 'वैजापूर व छत्रपती संभाजीनगर परिसरात जमीन मोजणी, नकाशा वाचन, घराचे प्लॅन किंवा महसूल विषयक मदतीसाठी संपर्क साधा.',
         whatsappCard: {
           title: 'WhatsApp वर त्वरित संवाद साधा',
           desc: 'तुमचा प्रश्न किंवा सातबारा आम्हाला WhatsApp वर पाठवा, आमचे तज्ज्ञ तुम्हाला काही मिनिटांत मार्गदर्शन करतील.',
@@ -249,7 +250,7 @@ export const CONTENT = {
       timingsLabel: 'Working Hours',
       timings: 'Mon - Sat, 9:00 AM to 7:00 PM',
       addressLabel: 'Office Address',
-      address: 'More Patil Udyog Samuh, Chhatrapati Sambhajinagar, Maharashtra - 431001',
+      address: 'More Patil Udyog Samuh, Vaijapur, Maharashtra',
       phoneLabel: 'Phone',
       email: 'contact@mpug.in'
     },
@@ -258,15 +259,15 @@ export const CONTENT = {
     pages: {
       home: {
         seo: {
-          title: 'More Patil Udyog Samuh (MPUG) | Land Surveying & Construction Guidance Sambhajinagar',
-          description: 'Professional land surveying near you, modern 2D/3D house floor plans, boundary verification, and 7/12 land revenue consultancy in Chhatrapati Sambhajinagar.',
-          keywords: 'land measurement near me, land surveying Sambhajinagar, house plan designer, plot boundary checking, 7/12 document guidance, 2D 3D house floor plan, More Patil Udyog Samuh, MPUG'
+          title: 'More Patil Udyog Samuh (MPUG) | Land Surveyor in Vaijapur',
+          description: 'Land surveying, plot boundary checks, 2D/3D house plans, Gut maps, and 7/12 guidance in Vaijapur and Chhatrapati Sambhajinagar.',
+          keywords: 'More Patil Udyog Samuh Vaijapur, MPUG Vaijapur, land surveyor Vaijapur, land measurement Vaijapur, farm land survey, plot boundary survey, house plan designer Vaijapur, 7/12 guidance, land survey Sambhajinagar'
         },
         eyebrow: 'MPUG · Land Surveying & Construction Consultancy',
         titleBeforeEm: 'From Land Measurement to ',
         titleEm: 'Construction',
         titleAfterEm: ' Guidance — Everything in One Place',
-        lead: 'For years, More Patil Udyog Samuh has been providing landowners, farmers, builders, and homebuyers with certified digital land surveying, 2D/3D house blueprints, cadastral map verification, and dependable land revenue advice.',
+        lead: 'Based in Vaijapur, More Patil Udyog Samuh serves farmers, landowners, builders, and homebuyers in Vaijapur and Chhatrapati Sambhajinagar with land surveys, house plans, cadastral map guidance, and land revenue advice.',
         whatsappCta: '🟢 Chat on WhatsApp',
         trustPillars: [
           { label: 'Trust', desc: 'Hundreds of Satisfied Clients' },
@@ -277,13 +278,13 @@ export const CONTENT = {
 
       services: {
         seo: {
-          title: 'Land Surveying & Architectural Services Sambhajinagar | MPUG',
-          description: 'Explore certified services: Total Station land surveys, 2D/3D Vastu house plans, Cadastral Gut map reading, 7/12 Ferfar guidance & building construction supervision.',
-          keywords: 'land survey services, house blueprint designer Sambhajinagar, Gut map procurement, plot boundary demarcation, 7/12 mutation guidance, building permission consultancy'
+          title: 'Land Surveying & House Plans in Vaijapur | MPUG Services',
+          description: 'Explore land surveys, 2D/3D house plans, Gut map reading, plot boundary checks, and 7/12 guidance in Vaijapur and Chhatrapati Sambhajinagar.',
+          keywords: 'land survey services Vaijapur, land measurement Vaijapur, house plan designer Vaijapur, Gut map services, plot boundary demarcation, 7/12 mutation guidance, land survey Sambhajinagar'
         },
         eyebrow: 'Our Complete Suite of Services',
         title: 'Expert Solutions for Every Land, Mapping & Construction Requirement',
-        subtitle: 'From physical demarcation to municipal approvals and structural guidance — certified precision at every step.',
+        subtitle: 'Serving Vaijapur and Chhatrapati Sambhajinagar with land surveys, house plans, and construction guidance.',
         items: [
           {
             num: '01',
@@ -343,13 +344,13 @@ export const CONTENT = {
 
       about: {
         seo: {
-          title: 'About More Patil Udyog Samuh (MPUG) | Trusted Land Surveyors Sambhajinagar',
-          description: 'Learn about MPUG: A premier consultancy built on trust, precision, and prompt service for farmers, property owners, and builders.',
-          keywords: 'about MPUG, land surveyors Sambhajinagar, More Patil Udyog Samuh history, certified civil consultants'
+          title: 'About More Patil Udyog Samuh (MPUG) | Vaijapur',
+          description: 'Learn about More Patil Udyog Samuh, based in Vaijapur and serving Vaijapur and Chhatrapati Sambhajinagar with land survey and house plan services.',
+          keywords: 'More Patil Udyog Samuh Vaijapur, about MPUG, land surveyors Vaijapur, land survey Sambhajinagar'
         },
         eyebrow: 'About Our Organization',
         title: 'Built on Trust, Precision and Client Satisfaction',
-        lead: 'More Patil Udyog Samuh (MPUG) is a premier consultancy in Chhatrapati Sambhajinagar dedicated to providing certified, transparent, and accurate land surveying and architectural services.',
+        lead: 'More Patil Udyog Samuh (MPUG) is based in Vaijapur and provides transparent land surveying and architectural services in Vaijapur and Chhatrapati Sambhajinagar.',
         story: [
           'Land is one of the most significant assets an individual or family can own. Even a slight discrepancy in boundary demarcation, village cadastral maps, or revenue documents can cause decades of uncertainty. At More Patil Udyog Samuh, our mission is to eliminate that ambiguity through scientific surveying instruments and in-depth knowledge of land revenue laws.',
           'Over the years, we have assisted hundreds of landowners in resolving boundary ambiguities, helped families build their dream homes with Vastu-compliant 2D/3D designs, and guided clients smoothly through administrative revenue procedures.'
@@ -407,12 +408,12 @@ export const CONTENT = {
       contact: {
         seo: {
           title: 'Contact Us | More Patil Udyog Samuh (MPUG) | Phone: 9923991364',
-          description: 'Get in touch for land surveying, house plans, or 7/12 guidance. Call 9923991364 or visit our office in Chhatrapati Sambhajinagar.',
-          keywords: 'contact MPUG, land surveyor phone number Sambhajinagar, MPUG address, land survey quote'
+          description: 'Contact the Vaijapur office of More Patil Udyog Samuh for land surveying, house plans, or 7/12 guidance in Vaijapur and Chhatrapati Sambhajinagar.',
+          keywords: 'contact More Patil Udyog Samuh Vaijapur, MPUG Vaijapur contact, land surveyor phone number Vaijapur, land survey Sambhajinagar'
         },
         eyebrow: 'Contact Our Office',
         title: 'Speak with Our Experts Today',
-        desc: 'Have a question about your land boundary, architectural plan, or revenue document? We are ready to assist you.',
+        desc: 'Contact us in Vaijapur or Chhatrapati Sambhajinagar for land surveys, house plans, and land revenue guidance.',
         whatsappCard: {
           title: 'Instant WhatsApp Assistance',
           desc: 'Message us your requirement or share your 7/12 document directly on WhatsApp for an immediate consultation.',

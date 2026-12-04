@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/Breadcrumbs';
+import { SITE_METADATA } from '../data/content';
 
 export default function AboutPage({ content, lang }) {
   const pageContent = content.pages.about;
@@ -22,10 +23,11 @@ export default function AboutPage({ content, lang }) {
       telephone: `+91${contact.phone}`,
       address: {
         '@type': 'PostalAddress',
-        addressLocality: lang === 'mr' ? 'छत्रपती संभाजीनगर' : 'Chhatrapati Sambhajinagar',
+        addressLocality: SITE_METADATA.cityEnglish,
         addressRegion: 'Maharashtra',
         addressCountry: 'IN'
-      }
+      },
+      areaServed: SITE_METADATA.serviceAreas
     }
   };
 

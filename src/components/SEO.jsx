@@ -6,24 +6,27 @@ export default function SEO({ seo, lang, pagePath, structuredData }) {
     document.documentElement.lang = lang;
     document.title = seo.title;
 
-    // Update meta description
-    let descMeta = document.querySelector('meta[name="description"]');
-    if (descMeta) {
-      descMeta.setAttribute('content', seo.description);
-    }
-
-    // Update meta keywords
-    let kwMeta = document.querySelector('meta[name="keywords"]');
-    if (!kwMeta) {
-      kwMeta = document.createElement('meta');
-      kwMeta.name = 'keywords';
-      document.head.appendChild(kwMeta);
-    }
-    kwMeta.setAttribute('content', seo.keywords);
-
-    // Canonical link
     const cleanPath = pagePath ? `${pagePath}/` : '';
     const canonicalUrl = `${SITE_METADATA.domain}/${lang}/${cleanPath}`;
+    const setMeta = (attribute, key, content) => {
+      let meta = document.querySelector(`meta[${attribute}="${key}"]`);
+      if (!meta) {
+        meta = document.createElement('meta');
+        meta.setAttribute(attribute, key);
+        document.head.appendChild(meta);
+      }
+      meta.setAttribute('content', content);
+    };
+
+    setMeta('name', 'description', seo.description);
+    setMeta('name', 'keywords', seo.keywords);
+    setMeta('property', 'og:title', seo.title);
+    setMeta('property', 'og:description', seo.description);
+    setMeta('property', 'og:url', canonicalUrl);
+    setMeta('property', 'og:site_name', lang === 'mr' ? 'मोरे पाटील उद्योग समूह' : 'More Patil Udyog Samuh');
+    setMeta('name', 'twitter:title', seo.title);
+    setMeta('name', 'twitter:description', seo.description);
+
     let canonical = document.querySelector('link[rel="canonical"]');
     if (!canonical) {
       canonical = document.createElement('link');
@@ -66,20 +69,14 @@ export default function SEO({ seo, lang, pagePath, structuredData }) {
           name: lang === 'mr' ? 'मोरे पाटील उद्योग समूह (MPUG)' : 'More Patil Udyog Samuh (MPUG)',
           url: `${SITE_METADATA.domain}/${lang}/`,
           telephone: `+91${SITE_METADATA.phone}`,
-          image: `${SITE_METADATA.domain}/assets/og-image.jpg`,
           priceRange: '₹₹',
           address: {
             '@type': 'PostalAddress',
-            addressLocality: lang === 'mr' ? 'छत्रपती संभाजीनगर' : 'Chhatrapati Sambhajinagar',
+            addressLocality: SITE_METADATA.cityEnglish,
             addressRegion: 'Maharashtra',
-            addressCountry: 'IN',
-            postalCode: '431001'
+            addressCountry: 'IN'
           },
-          geo: {
-            '@type': 'GeoCoordinates',
-            latitude: 19.8762,
-            longitude: 75.3433
-          },
+          areaServed: SITE_METADATA.serviceAreas,
           openingHoursSpecification: [
             {
               '@type': 'OpeningHoursSpecification',
@@ -89,7 +86,7 @@ export default function SEO({ seo, lang, pagePath, structuredData }) {
             }
           ]
         },
-        structuredData || {}
+        ...(structuredData ? [structuredData] : [])
       ]
     };
 
